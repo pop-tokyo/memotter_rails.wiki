@@ -1,0 +1,31 @@
+constructor {
+  this.state = {
+    current_page: ""
+  }
+}
+
+render {
+ token = localStorage.getItem('access_token');
+ if token.nil?
+    get api/v1/login
+  else 
+   go_to_page(token)
+}
+
+after_login(new_token) ={
+  localStorage.setItem('access_token', new_token);
+  setState{
+  current_page: "world"
+}
+  go_to_page(new_token)
+}
+
+
+go_to_page() = {
+if current_page == "mypage"
+  get api/v1/mypage
+elseif current_page == "world"
+  get api/v1/world
+else
+ get api/v1/home
+}
