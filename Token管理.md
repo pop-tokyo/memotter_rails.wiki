@@ -1,3 +1,4 @@
+React
 ```
 constructor {
   this.state = {
@@ -30,4 +31,10 @@ elseif current_page == "world"
 else
  get api/v1/home
 }
+```
+
+
+Rails API
+```
+
 ```
