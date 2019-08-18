@@ -37,7 +37,7 @@ else
 Rails API
 ```
 class ApplicationController
-  before_action: check_auth
+  before_action: authenticate_user!
 end
 
 ```
