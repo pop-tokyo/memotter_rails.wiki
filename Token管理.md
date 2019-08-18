@@ -36,5 +36,8 @@ else
 
 Rails API
 ```
+class ApplicationController
+  before_action: check_auth
+end
 
 ```
