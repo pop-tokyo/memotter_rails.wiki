@@ -1,3 +1,9 @@
+1. Routerを入れる
+2. memotter/siginup と signinを分ける(見た目は同じ)
+3. sign upは 名前、画像(とりあえず仮で自動で入れる)、mail、passを入力できるようにする
+4. memotter/popmac に飛ばす
+
+
 React
 ```
 constructor {
